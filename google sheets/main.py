@@ -1,9 +1,10 @@
 from sheets_ai import SheetsAI  # Import your SheetsAI class
+import os
 
 # Replace with your actual keys and file paths
-GEMINI_API_KEY = "AIzaSyBTMexQW4idhwwn80T94PEUdqCS3E0yPJA"  # Get this from Google AI Studio
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "YOUR_GEMINI_API_KEY_HERE")  # Get this from Google AI Studio
 SERVICE_ACCOUNT_FILE = "credentials.json"  # Path to your downloaded JSON key
-SPREADSHEET_ID = "1U4Pmhk4DmDDRDMJuPVAnxMmVS3VffD19JEe1beeFnTg"  # The ID from your Google Sheet URL
+SPREADSHEET_ID = os.getenv("SPREADSHEET_ID", "YOUR_SPREADSHEET_ID_HERE")  # The ID from your Google Sheet URL
 
 def main():
     try:
